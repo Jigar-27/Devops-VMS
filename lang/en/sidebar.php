@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'visitor_management' => 'Visitor Management',
+    'dashboard'          => 'Dashboard',
+    'data_entry'         => 'Data Entry',
+
+    'facilities_staff_managemnt'         => 'Facilities & Staff Management',
+    'officials'           => 'Officials',
+    'departments'         => 'Departments',
+    'floors'              => 'Floors',
+    'blocks'              => 'Blocks',
+    'buildings'           => 'Buildings',
+
+    'user_management' => 'User Management',
+    'users'           => 'Users',
+    'roles'           => 'Roles',
+    'permissions'     => 'Permissions',
+
+    'settings' => 'Settings',
+
+    'add_visits'   => 'Add Visits',
+    'visits' => 'Visits',
+    'visitors' => 'Visitors',
+    'todays_visits' => "Today's Visits",
+    'visitor_pass' => 'Visitor Pass',
+    'documents' => 'Documents',
+    'add_new_visit' => 'Add New Visit',
+    'visits_history' => 'Visits History',
+    'system'    => 'System',
+    'General_Settings' => 'General Settings',
+    'Language' => 'Language',
+    'Custom_Pages' => 'Custom Pages',
+    'Create_New' => 'Create New',
+    'Title' => 'Title',
+    'Actions' => 'Actions',
+    'Activity_Logs' => 'Activity Logs',
+    'All_Priorities' => 'All Priorities',
+    'User' => 'User',
+    'Operation' => 'Operation',
+    'Priority' => 'Priority',
+    'Time' => 'Time',
+
+    'export'       => 'Export',
+    'print'        => 'Print',
+    'csv'          => 'CSV',
+    'excel'        => 'Excel',
+    'pdf'          => 'PDF',
+    'copy'         => 'Copy',
+];
